@@ -8,8 +8,7 @@ function esc(str) {
   return String(str || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 
-function iconHtml(name, url) {
-  if (url) return `<img class="game-icon" src="${esc(url)}" alt="${esc(name)}" loading="lazy" referrerpolicy="no-referrer" data-name="${esc(name)}" />`;
+function iconHtml(name) {
   const s = String(name || "?");
   let h = 0;
   for (let i = 0; i < s.length; i += 1) h = (h * 31 + s.charCodeAt(i)) % COLORS.length;
@@ -40,9 +39,9 @@ async function loadData() {
 const currentList = () => (state.data.data[state.boardId] || {})[state.date] || [];
 
 function renderTable(list) {
-  const sortTh = $("sortDeltaTh");
-  sortTh.classList.toggle("is-active", state.sortBy === "delta");
-  sortTh.textContent = state.sortBy === "delta" ? "较前日变化 ↓" : "较前日变化 ⇅";
+  const sortBtn = $("sortDeltaBtn");
+  sortBtn.classList.toggle("is-active", state.sortBy === "delta");
+  sortBtn.textContent = state.sortBy === "delta" ? "按涨幅 ↓" : "较前日变化 ⇅";
 
   const kw = state.keyword.trim().toLowerCase();
   const rows = list.filter((x) => (state.status === "all" || x.status === state.status)
@@ -67,7 +66,7 @@ function renderTable(list) {
     const cat = x.category ? `<span class="cat-tag">${esc(x.category)}</span>` : `<span class="muted">—</span>`;
     return `<tr data-game-key="${esc(x.app_id || x.name)}">`
       + `<td class="w-rank"><span class="rank-badge${topCls}">${x.rank}</span></td>`
-      + `<td><div class="game-cell">${iconHtml(x.name, x.icon)}<div class="ellipsis"><div class="game-name ellipsis">${esc(x.name)}</div><div class="muted ellipsis">${x.publisher ? esc(x.publisher) : "—"}</div></div></div></td>`
+      + `<td><div class="game-cell">${iconHtml(x.name)}<div class="ellipsis"><div class="game-name ellipsis">${esc(x.name)}</div><div class="muted ellipsis">${x.publisher ? esc(x.publisher) : "—"}</div></div></div></td>`
       + `<td class="w-cat">${cat}</td><td class="w-chg">${changeHtml(x)}</td><td class="w-trend"><span class="trend-link">查看走势 ›</span></td></tr>`;
   }).join("");
 }
@@ -109,7 +108,7 @@ function openTrend(gameKey) {
   const dates = state.data.dates;
   const ranks = entry.ranks || [];
   const board = state.data.boards.find((b) => b.id === state.boardId);
-  $("modalAvatar").innerHTML = iconHtml(entry.name, entry.icon);
+  $("modalAvatar").innerHTML = iconHtml(entry.name);
   $("modalTitle").textContent = entry.name;
   $("modalSubtitle").textContent = [board && board.name, entry.category, entry.publisher].filter(Boolean).join(" · ") || "近 7 日排名轨迹";
 
@@ -142,9 +141,6 @@ function openTrend(gameKey) {
 }
 
 function bindEvents() {
-  document.addEventListener("error", (e) => {
-    if (e.target && e.target.tagName === "IMG" && e.target.classList.contains("game-icon")) e.target.outerHTML = iconHtml(e.target.dataset.name || e.target.alt, "");
-  }, true);
   $("searchInput").oninput = (e) => { state.keyword = e.target.value; renderTable(currentList()); };
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") $("trendModal").hidden = true; });
   document.addEventListener("click", (e) => {

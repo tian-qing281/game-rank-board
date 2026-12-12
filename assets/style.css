@@ -152,9 +152,19 @@ tbody tr:last-child td { border-bottom: none; }
 .w-cat { width: 120px; }
 .w-chg { width: 190px; }
 .w-trend { width: 92px; text-align: right; }
-.sortable { cursor: pointer; user-select: none; }
-.sortable:hover,
-.sortable.is-active { color: var(--primary); }
+.sort-btn {
+  border: 1px solid var(--border);
+  background: #f8fafc;
+  color: #334155;
+  border-radius: 6px;
+  padding: 3px 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.15s;
+}
+.sort-btn:hover { border-color: var(--primary); color: var(--primary); }
+.sort-btn.is-active { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
 
 /* 徽章与游戏单元 */
 .rank-badge {
@@ -173,10 +183,11 @@ tbody tr:last-child td { border-bottom: none; }
 .rank-badge.top-3 { background: linear-gradient(135deg, #c2410c, #ea580c); color: #fff; }
 
 .game-cell { display: flex; align-items: center; gap: 11px; min-width: 0; }
-.game-icon,
-.game-avatar { width: 38px; height: 38px; border-radius: 9px; flex-shrink: 0; }
-.game-icon { object-fit: cover; border: 1px solid var(--border); background: #f8fafc; }
 .game-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+  flex-shrink: 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
