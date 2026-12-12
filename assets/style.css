@@ -1,3 +1,5 @@
+
+
 :root {
   --bg: #f4f6fb;
   --card: #fff;
@@ -150,6 +152,9 @@ tbody tr:last-child td { border-bottom: none; }
 .w-cat { width: 120px; }
 .w-chg { width: 190px; }
 .w-trend { width: 92px; text-align: right; }
+.sortable { cursor: pointer; user-select: none; }
+.sortable:hover,
+.sortable.is-active { color: var(--primary); }
 
 /* 徽章与游戏单元 */
 .rank-badge {

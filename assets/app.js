@@ -2,7 +2,7 @@
 
 const COLORS = ["#2563eb", "#0891b2", "#7c3aed", "#db2777", "#ea580c", "#059669", "#4f46e5", "#d97706"];
 const $ = (id) => document.getElementById(id);
-const state = { data: null, boardId: "", date: "", keyword: "", status: "all" };
+const state = { data: null, boardId: "", date: "", keyword: "", status: "all", sortBy: "rank" };
 
 function esc(str) {
   return String(str || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -40,9 +40,20 @@ async function loadData() {
 const currentList = () => (state.data.data[state.boardId] || {})[state.date] || [];
 
 function renderTable(list) {
+  const sortTh = $("sortDeltaTh");
+  sortTh.classList.toggle("is-active", state.sortBy === "delta");
+  sortTh.textContent = state.sortBy === "delta" ? "较前日变化 ↓" : "较前日变化 ⇅";
+
   const kw = state.keyword.trim().toLowerCase();
   const rows = list.filter((x) => (state.status === "all" || x.status === state.status)
     && (!kw || (x.name || "").toLowerCase().includes(kw) || (x.publisher || "").toLowerCase().includes(kw)));
+  if (state.sortBy === "delta") {
+    rows.sort((a, b) => {
+      const da = typeof a.delta === "number" ? a.delta : -Infinity;
+      const db = typeof b.delta === "number" ? b.delta : -Infinity;
+      return db !== da ? db - da : a.rank - b.rank;
+    });
+  }
   $("resultCount").textContent = `共 ${rows.length} / ${list.length} 款`;
   $("tableWrap").hidden = rows.length === 0;
   $("stateMessage").hidden = rows.length > 0;
@@ -137,7 +148,7 @@ function bindEvents() {
   $("searchInput").oninput = (e) => { state.keyword = e.target.value; renderTable(currentList()); };
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") $("trendModal").hidden = true; });
   document.addEventListener("click", (e) => {
-    const el = e.target.closest("[data-close],[data-board],[data-date],[data-shift],[data-status],[data-game-key]");
+    const el = e.target.closest("[data-close],[data-board],[data-date],[data-shift],[data-status],[data-sort],[data-game-key]");
     if (!el) return;
     if (el.dataset.close) {
       $("trendModal").hidden = true;
@@ -153,6 +164,9 @@ function bindEvents() {
     } else if (el.dataset.status) {
       state.status = el.dataset.status;
       $("statusFilters").querySelectorAll(".chip").forEach((c) => c.classList.toggle("active", c === el));
+      renderTable(currentList());
+    } else if (el.dataset.sort) {
+      state.sortBy = state.sortBy === "delta" ? "rank" : "delta";
       renderTable(currentList());
     } else if (el.dataset.gameKey) {
       openTrend(el.dataset.gameKey);
