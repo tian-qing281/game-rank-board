@@ -1,0 +1,22 @@
+# 防止面试原题 PDF 与打包压缩包进入公开仓库
+*.pdf
+*.zip
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 临时探测与测试脚本
+probe_*.py
+tmp_*
+*.tmp
+*.log

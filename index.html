@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <title>小游戏动态榜单 · 微信 &amp; 抖音近 7 日排名看板</title>
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div>
+        <div class="row gap-sm">
+          <h1>小游戏动态榜单</h1>
+          <span class="pill" id="metaDate">数据日期：--</span>
+        </div>
+        <p class="muted">微信小游戏 &amp; 抖音小游戏 Top 20 日榜追踪与较前日名次变化</p>
+      </div>
+      <div class="meta muted">
+        <span>更新时间：<strong id="metaUpdated">--</strong></span>
+        <span>来源：<a id="metaSource" href="https://ai.xianjianwendao.com/kb/rank" target="_blank" rel="noopener noreferrer">游戏研究所pro</a></span>
+        <span id="metaBaseline">基准日：--</span>
+      </div>
+    </header>
+
+    <section class="panel controls">
+      <div class="row gap-sm">
+        <span class="label">榜单</span>
+        <div class="row gap-xs" id="boardTabs"></div>
+      </div>
+      <div class="row gap-sm">
+        <span class="label">日期</span>
+        <button type="button" class="btn" id="prevDateBtn" data-shift="-1">← 前一天</button>
+        <div class="row gap-xs" id="dateButtons"></div>
+        <button type="button" class="btn" id="nextDateBtn" data-shift="1">后一天 →</button>
+      </div>
+    </section>
+
+    <section class="summary" id="summaryCards"></section>
+
+    <main class="panel table-panel">
+      <div class="toolbar">
+        <input type="search" id="searchInput" class="search" placeholder="搜索游戏名或发行商..." autocomplete="off" />
+        <div class="row gap-xs" id="statusFilters">
+          <button type="button" class="chip active" data-status="all">全部</button>
+          <button type="button" class="chip" data-status="up">上升</button>
+          <button type="button" class="chip" data-status="down">下降</button>
+          <button type="button" class="chip" data-status="same">持平</button>
+          <button type="button" class="chip" data-status="new">新进榜</button>
+        </div>
+        <span class="muted count" id="resultCount">共 0 款</span>
+      </div>
+      <div id="stateMessage" class="state-msg" hidden></div>
+      <div class="table-wrap" id="tableWrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="w-rank">排名</th>
+              <th>游戏 / 发行商</th>
+              <th class="w-cat">分类</th>
+              <th class="w-chg">较前日变化</th>
+              <th class="w-trend">7 日走势</th>
+            </tr>
+          </thead>
+          <tbody id="rankTbody"></tbody>
+        </table>
+      </div>
+    </main>
+
+    <footer class="footer muted">名次变化口径：基于前一日原始全量榜单（Top 100+）比对；红升绿降，点击任意行或黑马卡查看近 7 日走势。</footer>
+  </div>
+
+  <div id="trendModal" class="modal" hidden role="dialog" aria-modal="true">
+    <div class="backdrop" data-close="1"></div>
+    <div class="panel modal-card">
+      <div class="modal-head">
+        <div id="modalAvatar"></div>
+        <div class="modal-info"><h2 id="modalTitle">游戏走势</h2><p class="muted" id="modalSubtitle">--</p></div>
+        <button type="button" class="btn close-btn" data-close="1" aria-label="关闭">✕</button>
+      </div>
+      <div class="chart-box" id="trendChartBox"></div>
+      <div class="day-strip" id="trendDayStrip"></div>
+    </div>
+  </div>
+
+  <script src="./data/rankings.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

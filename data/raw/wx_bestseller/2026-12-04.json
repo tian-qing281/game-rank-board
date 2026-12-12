@@ -1,0 +1,811 @@
+{
+  "board_id": "wx_bestseller",
+  "platform": "wx_minigame",
+  "rank_type": "bestseller",
+  "date": "2026-12-04",
+  "fetched_at": "2026-12-11T22:21:51+08:00",
+  "source_url": "https://ai.xianjianwendao.com/kb/rank?platform=wx_minigame&rank_type=bestseller&period=day&date=2026-12-04",
+  "total_count": 100,
+  "items": [
+    {
+      "rank": 1,
+      "app_id": "34692328",
+      "name": "三国：冰河时代",
+      "category": "策略",
+      "publisher": "途游",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34692328"
+    },
+    {
+      "rank": 2,
+      "app_id": "34592330",
+      "name": "向僵尸开炮",
+      "category": "塔防",
+      "publisher": "大梦龙途",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592330"
+    },
+    {
+      "rank": 3,
+      "app_id": "34742338",
+      "name": "灵画师",
+      "category": "开箱",
+      "publisher": "波克",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34742338"
+    },
+    {
+      "rank": 4,
+      "app_id": "34963367",
+      "name": "向末日开炮",
+      "category": "策略",
+      "publisher": "大梦龙途",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34963367"
+    },
+    {
+      "rank": 5,
+      "app_id": "34592329",
+      "name": "浪漫餐厅",
+      "category": "二合",
+      "publisher": "柠檬微趣",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592329"
+    },
+    {
+      "rank": 6,
+      "app_id": "34817273",
+      "name": "梦幻消除战",
+      "category": "二合",
+      "publisher": "喜扑游戏",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34817273"
+    },
+    {
+      "rank": 7,
+      "app_id": "34820282",
+      "name": "向往的生活",
+      "category": "二合",
+      "publisher": "深圳必凡",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34820282"
+    },
+    {
+      "rank": 8,
+      "app_id": "34965446",
+      "name": "甄嬛传：归来",
+      "category": "益智",
+      "publisher": "深圳市拾光筑梦文化传媒有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34965446"
+    },
+    {
+      "rank": 9,
+      "app_id": "34966958",
+      "name": "我叫MT：崛起",
+      "category": "卡牌",
+      "publisher": "海南祺曜互动娱乐有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34966958"
+    },
+    {
+      "rank": 10,
+      "app_id": "34842350",
+      "name": "疯狂水世界",
+      "category": "策略",
+      "publisher": "益世界",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34842350"
+    },
+    {
+      "rank": 11,
+      "app_id": "34966930",
+      "name": "我在古代有座城",
+      "category": "经营",
+      "publisher": "安徽盈趣网络科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34966930"
+    },
+    {
+      "rank": 12,
+      "app_id": "34967181",
+      "name": "镇魂街：破晓",
+      "category": "卡牌",
+      "publisher": "广州元壤网络科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34967181"
+    },
+    {
+      "rank": 13,
+      "app_id": "34592326",
+      "name": "腾讯欢乐斗地主",
+      "category": "斗地主",
+      "publisher": "深圳市腾讯计算机系统有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592326"
+    },
+    {
+      "rank": 14,
+      "app_id": "34632349",
+      "name": "无尽冬日",
+      "category": "策略",
+      "publisher": "点点互动",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34632349"
+    },
+    {
+      "rank": 15,
+      "app_id": "34592377",
+      "name": "青云诀之伏魔",
+      "category": "放置",
+      "publisher": "青时游戏",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592377"
+    },
+    {
+      "rank": 16,
+      "app_id": "34752355",
+      "name": "欢乐战三国",
+      "category": "卡牌",
+      "publisher": "冰川网络",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34752355"
+    },
+    {
+      "rank": 17,
+      "app_id": "34818118",
+      "name": "奔奔王国",
+      "category": "策略",
+      "publisher": "点点互动",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34818118"
+    },
+    {
+      "rank": 18,
+      "app_id": "34592381",
+      "name": "跃动小子",
+      "category": "开箱",
+      "publisher": "波克",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592381"
+    },
+    {
+      "rank": 19,
+      "app_id": "34819273",
+      "name": "我的花园世界",
+      "category": "女性经营",
+      "publisher": "厦门摩多",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34819273"
+    },
+    {
+      "rank": 20,
+      "app_id": "34963907",
+      "name": "工匠小能手",
+      "category": "二合",
+      "publisher": "深圳动能无线",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34963907"
+    },
+    {
+      "rank": 21,
+      "app_id": "34632344",
+      "name": "武侠大明星",
+      "category": "塔防",
+      "publisher": "大梦龙途",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34632344"
+    },
+    {
+      "rank": 22,
+      "app_id": "34922952",
+      "name": "空格之境",
+      "category": "二合",
+      "publisher": "全民互动",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34922952"
+    },
+    {
+      "rank": 23,
+      "app_id": "34902347",
+      "name": "肥鹅美食街",
+      "category": "二合",
+      "publisher": "豪腾嘉科",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34902347"
+    },
+    {
+      "rank": 24,
+      "app_id": "34802431",
+      "name": "造化仙府",
+      "category": "策略",
+      "publisher": "途游",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34802431"
+    },
+    {
+      "rank": 25,
+      "app_id": "34816565",
+      "name": "永远的蔚蓝星球",
+      "category": "塔防",
+      "publisher": "9377系",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34816565"
+    },
+    {
+      "rank": 26,
+      "app_id": "34592328",
+      "name": "寻道大千",
+      "category": "开箱",
+      "publisher": "三七集团",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592328"
+    },
+    {
+      "rank": 27,
+      "app_id": "34602412",
+      "name": "原始征途",
+      "category": "MMORPG",
+      "publisher": "上海巨人",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34602412"
+    },
+    {
+      "rank": 28,
+      "app_id": "34963638",
+      "name": "天命行者",
+      "category": "放置",
+      "publisher": "大蓝",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34963638"
+    },
+    {
+      "rank": 29,
+      "app_id": "34632401",
+      "name": "四季合合",
+      "category": "二合",
+      "publisher": "青岛蓝飞",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34632401"
+    },
+    {
+      "rank": 30,
+      "app_id": "34966588",
+      "name": "西游灵兽纪",
+      "category": "ARPG",
+      "publisher": "广州天纵网络科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34966588"
+    },
+    {
+      "rank": 31,
+      "app_id": "34592416",
+      "name": "神器传说",
+      "category": "开箱",
+      "publisher": "全民互动",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592416"
+    },
+    {
+      "rank": 32,
+      "app_id": "34762384",
+      "name": "开心消消乐",
+      "category": "消除",
+      "publisher": "北京乐元素",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34762384"
+    },
+    {
+      "rank": 33,
+      "app_id": "34963811",
+      "name": "永夜起源",
+      "category": "回合制",
+      "publisher": "广州招崭信息科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34963811"
+    },
+    {
+      "rank": 34,
+      "app_id": "34965343",
+      "name": "精英军团",
+      "category": "策略",
+      "publisher": "杭州叙炽网络科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34965343"
+    },
+    {
+      "rank": 35,
+      "app_id": "34963600",
+      "name": "大王请上阵",
+      "category": "回合制",
+      "publisher": "益世界、广州锐特银网络科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34963600"
+    },
+    {
+      "rank": 36,
+      "app_id": "34963599",
+      "name": "斗破苍穹：斗帝之路",
+      "category": "动作",
+      "publisher": "三七集团",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34963599"
+    },
+    {
+      "rank": 37,
+      "app_id": "34813882",
+      "name": "道友来挖宝",
+      "category": "回合制",
+      "publisher": "吉比特",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34813882"
+    },
+    {
+      "rank": 38,
+      "app_id": "34592396",
+      "name": "大话西游归来",
+      "category": "回合制",
+      "publisher": "网易游戏",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592396"
+    },
+    {
+      "rank": 39,
+      "app_id": "34592406",
+      "name": "王者征途",
+      "category": "MMORPG",
+      "publisher": "上海巨人",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592406"
+    },
+    {
+      "rank": 40,
+      "app_id": "34592363",
+      "name": "雀神广东麻将",
+      "category": "麻将",
+      "publisher": "上海锋兮网络科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592363"
+    },
+    {
+      "rank": 41,
+      "app_id": "34592379",
+      "name": "次神：光之觉醒",
+      "category": "放置",
+      "publisher": "途游",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592379"
+    },
+    {
+      "rank": 42,
+      "app_id": "34592452",
+      "name": "海盗来了",
+      "category": "休闲",
+      "publisher": "北京豪腾",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592452"
+    },
+    {
+      "rank": 43,
+      "app_id": "34772445",
+      "name": "保卫向日葵",
+      "category": "塔防",
+      "publisher": "大梦龙途",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34772445"
+    },
+    {
+      "rank": 44,
+      "app_id": "34592399",
+      "name": "天龙八部荣耀版",
+      "category": "MMORPG",
+      "publisher": "成都初心",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592399"
+    },
+    {
+      "rank": 45,
+      "app_id": "34964412",
+      "name": "梦回甄嬛传",
+      "category": "女性",
+      "publisher": "广州擎迅网络科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34964412"
+    },
+    {
+      "rank": 46,
+      "app_id": "34963069",
+      "name": "镇邪人",
+      "category": "休闲",
+      "publisher": "三七集团",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34963069"
+    },
+    {
+      "rank": 47,
+      "app_id": "34966990",
+      "name": "三国志幻想大陆",
+      "category": "卡牌",
+      "publisher": "广州龙畅网络科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34966990"
+    },
+    {
+      "rank": 48,
+      "app_id": "34818205",
+      "name": "机智逃脱",
+      "category": "二合",
+      "publisher": "深圳必凡",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34818205"
+    },
+    {
+      "rank": 49,
+      "app_id": "34815984",
+      "name": "佣兵小镇",
+      "category": "卡牌",
+      "publisher": "成都爱奇艺景",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34815984"
+    },
+    {
+      "rank": 50,
+      "app_id": "34892765",
+      "name": "QQ经典农场",
+      "category": "女性经营",
+      "publisher": "腾讯（自研）",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34892765"
+    },
+    {
+      "rank": 51,
+      "app_id": "34592449",
+      "name": "指尖无双",
+      "category": "策略",
+      "publisher": "福州蓝琥珀",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592449"
+    },
+    {
+      "rank": 52,
+      "app_id": "34592443",
+      "name": "英雄杀",
+      "category": "卡牌",
+      "publisher": "IEG",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592443"
+    },
+    {
+      "rank": 53,
+      "app_id": "34592389",
+      "name": "百炼英雄",
+      "category": "卡牌",
+      "publisher": "深圳九九互动",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592389"
+    },
+    {
+      "rank": 54,
+      "app_id": "34964017",
+      "name": "奇幻果园",
+      "category": "经营",
+      "publisher": "杭州锦泽文化创意有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34964017"
+    },
+    {
+      "rank": 55,
+      "app_id": "34964308",
+      "name": "下方了",
+      "category": "肉鸽",
+      "publisher": "厦门飞鱼",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34964308"
+    },
+    {
+      "rank": 56,
+      "app_id": "34922636",
+      "name": "时尚百货城",
+      "category": "女性经营",
+      "publisher": "爱的番茄",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34922636"
+    },
+    {
+      "rank": 57,
+      "app_id": "34964622",
+      "name": "塔塔冒险队",
+      "category": "塔防",
+      "publisher": "上海莉莉丝计算机技术有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34964622"
+    },
+    {
+      "rank": 58,
+      "app_id": "34592355",
+      "name": "肥鹅健身房",
+      "category": "二合",
+      "publisher": "北京豪腾",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592355"
+    },
+    {
+      "rank": 59,
+      "app_id": "34592394",
+      "name": "梦幻西游网页版",
+      "category": "回合制",
+      "publisher": "网易游戏",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592394"
+    },
+    {
+      "rank": 60,
+      "app_id": "34592405",
+      "name": "塔防精灵",
+      "category": "塔防",
+      "publisher": "广州米娅",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592405"
+    },
+    {
+      "rank": 61,
+      "app_id": "34702331",
+      "name": "雷霆战机：集结",
+      "category": "射击",
+      "publisher": "北京爱乐游",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34702331"
+    },
+    {
+      "rank": 62,
+      "app_id": "34964660",
+      "name": "正中靶心2",
+      "category": "塔防",
+      "publisher": "北京金海部落文化有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34964660"
+    },
+    {
+      "rank": 63,
+      "app_id": "34592360",
+      "name": "改装大作战",
+      "category": "二合",
+      "publisher": "深圳必凡",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592360"
+    },
+    {
+      "rank": 64,
+      "app_id": "34962713",
+      "name": "勇者乱斗",
+      "category": "自走棋",
+      "publisher": "杭州电魂",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34962713"
+    },
+    {
+      "rank": 65,
+      "app_id": "34953248",
+      "name": "小镇派对",
+      "category": "二合",
+      "publisher": "上海趣滋滋",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34953248"
+    },
+    {
+      "rank": 66,
+      "app_id": "34965346",
+      "name": "剑网1：归来",
+      "category": "MMORPG",
+      "publisher": "珠海西山居世游科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34965346"
+    },
+    {
+      "rank": 67,
+      "app_id": "34967019",
+      "name": "星期六魔王",
+      "category": "放置",
+      "publisher": "厦门魔兔网络科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34967019"
+    },
+    {
+      "rank": 68,
+      "app_id": "34966902",
+      "name": "飞剑连诀",
+      "category": "文字MUD",
+      "publisher": "广州云山意象科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34966902"
+    },
+    {
+      "rank": 69,
+      "app_id": "34592425",
+      "name": "超能世界",
+      "category": "卡牌",
+      "publisher": "冰川网络",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592425"
+    },
+    {
+      "rank": 70,
+      "app_id": "34963517",
+      "name": "模拟城市：我是市长",
+      "category": "经营",
+      "publisher": "广州岂动网络科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34963517"
+    },
+    {
+      "rank": 71,
+      "app_id": "34953224",
+      "name": "心跳陷落",
+      "category": "女性",
+      "publisher": "苏州好玩友",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34953224"
+    },
+    {
+      "rank": 72,
+      "app_id": "34962533",
+      "name": "冲突小队",
+      "category": "塔防",
+      "publisher": "贪玩系",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34962533"
+    },
+    {
+      "rank": 73,
+      "app_id": "34966825",
+      "name": "仙临九界",
+      "category": "卡牌",
+      "publisher": "深圳盟趣科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34966825"
+    },
+    {
+      "rank": 74,
+      "app_id": "34963636",
+      "name": "暴走植物园",
+      "category": "塔防",
+      "publisher": "广州米娅",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34963636"
+    },
+    {
+      "rank": 75,
+      "app_id": "34816999",
+      "name": "新弹弹堂",
+      "category": "对战",
+      "publisher": "世纪华通系-",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34816999"
+    },
+    {
+      "rank": 76,
+      "app_id": "34814832",
+      "name": "指尖王国",
+      "category": "塔防",
+      "publisher": "深圳掌娱趣",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34814832"
+    },
+    {
+      "rank": 77,
+      "app_id": "34592353",
+      "name": "微乐四川麻将",
+      "category": "麻将",
+      "publisher": "家乡互动(厦门)网络科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592353"
+    },
+    {
+      "rank": 78,
+      "app_id": "34772500",
+      "name": "天境传说",
+      "category": "回合制",
+      "publisher": "冰川网络",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34772500"
+    },
+    {
+      "rank": 79,
+      "app_id": "34966273",
+      "name": "无畏冒险",
+      "category": "放置",
+      "publisher": "福州市仓山区零六零六网络科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34966273"
+    },
+    {
+      "rank": 80,
+      "app_id": "34952845",
+      "name": "狱国争霸",
+      "category": "策略",
+      "publisher": "北京豪腾",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34952845"
+    },
+    {
+      "rank": 81,
+      "app_id": "34592374",
+      "name": "叫我大掌柜",
+      "category": "经营",
+      "publisher": "三七集团",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592374"
+    },
+    {
+      "rank": 82,
+      "app_id": "34592483",
+      "name": "掼蛋",
+      "category": "扑克",
+      "publisher": "杭州边锋网络技术有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592483"
+    },
+    {
+      "rank": 83,
+      "app_id": "34942407",
+      "name": "城主别慌张",
+      "category": "塔防",
+      "publisher": "乐玩",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34942407"
+    },
+    {
+      "rank": 84,
+      "app_id": "34818120",
+      "name": "绝世仙王",
+      "category": "MMORPG",
+      "publisher": "冰风网络",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34818120"
+    },
+    {
+      "rank": 85,
+      "app_id": "34592332",
+      "name": "欢乐麻将",
+      "category": "麻将",
+      "publisher": "深圳市腾讯计算机系统有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592332"
+    },
+    {
+      "rank": 86,
+      "app_id": "34852606",
+      "name": "王者之弈",
+      "category": "自走棋",
+      "publisher": "广州米娅",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34852606"
+    },
+    {
+      "rank": 87,
+      "app_id": "34963934",
+      "name": "去有梦的小岛",
+      "category": "二合",
+      "publisher": "深圳必凡",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34963934"
+    },
+    {
+      "rank": 88,
+      "app_id": "34967115",
+      "name": "蜀将",
+      "category": "卡牌",
+      "publisher": "玉瑜",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34967115"
+    },
+    {
+      "rank": 89,
+      "app_id": "34592361",
+      "name": "口袋奇兵",
+      "category": "策略",
+      "publisher": "北京江娱",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592361"
+    },
+    {
+      "rank": 90,
+      "app_id": "34602378",
+      "name": "财神十三张",
+      "category": "扑克",
+      "publisher": "上海黑布林数码科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34602378"
+    },
+    {
+      "rank": 91,
+      "app_id": "34632429",
+      "name": "三国杀",
+      "category": "桌游",
+      "publisher": "杭州游卡",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34632429"
+    },
+    {
+      "rank": 92,
+      "app_id": "34963304",
+      "name": "无尽火线",
+      "category": "塔防",
+      "publisher": "途游",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34963304"
+    },
+    {
+      "rank": 93,
+      "app_id": "34816089",
+      "name": "一路狂飙",
+      "category": "塔防",
+      "publisher": "波克",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34816089"
+    },
+    {
+      "rank": 94,
+      "app_id": "34702332",
+      "name": "彩色消除",
+      "category": "消除",
+      "publisher": "深圳掌娱趣",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34702332"
+    },
+    {
+      "rank": 95,
+      "app_id": "34965065",
+      "name": "无尽宝藏",
+      "category": "放置",
+      "publisher": "深圳市魔力互动有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34965065"
+    },
+    {
+      "rank": 96,
+      "app_id": "34963175",
+      "name": "王者舰队",
+      "category": "回合制",
+      "publisher": "赫德时代",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34963175"
+    },
+    {
+      "rank": 97,
+      "app_id": "34966274",
+      "name": "玄渊九歌",
+      "category": "MMO",
+      "publisher": "广州游星信息技术有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34966274"
+    },
+    {
+      "rank": 98,
+      "app_id": "34592348",
+      "name": "微乐捉鸡麻将",
+      "category": "麻将",
+      "publisher": "家乡互动(厦门)网络科技有限公司",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34592348"
+    },
+    {
+      "rank": 99,
+      "app_id": "34822414",
+      "name": "生存33天",
+      "category": "卡牌",
+      "publisher": "三七集团",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34822414"
+    },
+    {
+      "rank": 100,
+      "app_id": "34962431",
+      "name": "大王请留步",
+      "category": "策略",
+      "publisher": "鸿萌互娱",
+      "icon": "https://ai.xianjianwendao.com/kb/imgproxy?platform=wx_minigame&app=34962431"
+    }
+  ]
+}
