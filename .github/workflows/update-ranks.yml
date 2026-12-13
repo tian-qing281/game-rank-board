@@ -2,8 +2,8 @@ name: Update MiniGame Rankings
 
 on:
   schedule:
-    # 每天北京时间 10:30（UTC 02:30）自动增量抓取当日 4 榜数据并重建 JSON/JS
-    - cron: "30 2 * * *"
+    # 每天北京时间 10:17（UTC 02:17，错开整点/半点队列高峰防丢触发）自动增量抓取当日 4 榜
+    - cron: "17 2 * * *"
   workflow_dispatch:
 
 permissions:
