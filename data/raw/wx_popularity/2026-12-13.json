@@ -1,0 +1,171 @@
+{
+  "board_id": "wx_popularity",
+  "platform": "wx_minigame",
+  "rank_type": "popularity",
+  "date": "2026-12-13",
+  "fetched_at": "2026-12-13T15:54:09+08:00",
+  "source_url": "https://rank.gravity-engine.com/rank-data/wechat/day/",
+  "total_count": 20,
+  "items": [
+    {
+      "rank": 1,
+      "app_id": "34592327",
+      "name": "羊了个羊：星球",
+      "category": "休闲",
+      "publisher": "北京简游科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/b36708406e382cbe105bdccf2fca1da0"
+    },
+    {
+      "rank": 2,
+      "app_id": "34967147",
+      "name": "最强解环王",
+      "category": "休闲",
+      "publisher": "杭州同趣科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/9f1dc5c185d3fd51906b48be3f4a5720"
+    },
+    {
+      "rank": 3,
+      "app_id": "34966933",
+      "name": "捞火锅啊",
+      "category": "休闲",
+      "publisher": "武汉千勋科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d6e46bdaf0a502065d4418e42c3650b4"
+    },
+    {
+      "rank": 4,
+      "app_id": "34968770",
+      "name": "球你排好序",
+      "category": "休闲",
+      "publisher": "",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/59cacc6fefa5e418453a78dcd983592b"
+    },
+    {
+      "rank": 5,
+      "app_id": "34966879",
+      "name": "沉浸式清洁达人",
+      "category": "其他",
+      "publisher": "深圳市时间坊贸易有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/57bdc3fab97784c4d98f11cae9efe674"
+    },
+    {
+      "rank": 6,
+      "app_id": "34970441",
+      "name": "砍竹子模拟器游戏",
+      "category": "休闲",
+      "publisher": "",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/1f7ee901cf1001d51ee2bcd73120c40c"
+    },
+    {
+      "rank": 7,
+      "app_id": "34592326",
+      "name": "腾讯欢乐斗地主",
+      "category": "棋牌",
+      "publisher": "深圳市腾讯计算机系统有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/3346274bed9aabffae3b4fb958caa380"
+    },
+    {
+      "rank": 8,
+      "app_id": "34964764",
+      "name": "上个了车",
+      "category": "休闲",
+      "publisher": "广州指望科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d4cd5f522c9462f319cde715c7847163"
+    },
+    {
+      "rank": 9,
+      "app_id": "34966159",
+      "name": "疯狂收杂物",
+      "category": "休闲",
+      "publisher": "广州尊悦文化发展有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/a65524f1ea2cb91e4072a3d363f25402"
+    },
+    {
+      "rank": 10,
+      "app_id": "34592325",
+      "name": "抓大鹅",
+      "category": "休闲",
+      "publisher": "青岛蓝飞互娱科技股份有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d85af53c8b419374c68c23931d867133"
+    },
+    {
+      "rank": 11,
+      "app_id": "34963367",
+      "name": "向末日开炮",
+      "category": "休闲",
+      "publisher": "海南易多量科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/07f3346ce3cd03764e6cbbbf1a9d7b52"
+    },
+    {
+      "rank": 12,
+      "app_id": "34892765",
+      "name": "QQ经典农场",
+      "category": "休闲",
+      "publisher": "深圳市腾讯计算机系统有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/45966eb06e92a14455ad134a095cebb7"
+    },
+    {
+      "rank": 13,
+      "app_id": "34882438",
+      "name": "一箭又一箭",
+      "category": "休闲",
+      "publisher": "海南掌趣网络科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/2b80997e88fca1eed8b6a9147852d2e3"
+    },
+    {
+      "rank": 14,
+      "app_id": "34965446",
+      "name": "甄嬛传：归来",
+      "category": "休闲",
+      "publisher": "深圳市拾光筑梦文化传媒有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f46ec606ee313d68c0c7d1b3a1b95697"
+    },
+    {
+      "rank": 15,
+      "app_id": "34762384",
+      "name": "开心消消乐",
+      "category": "休闲",
+      "publisher": "乐元素科技(北京)股份有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/13c4bcfdf3ec13ce93d309ef952f6a1c"
+    },
+    {
+      "rank": 16,
+      "app_id": "34967116",
+      "name": "老司机花式停车",
+      "category": "休闲",
+      "publisher": "长沙指色网络科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/2bfdad9b3be01283afd779d05daa139b"
+    },
+    {
+      "rank": 17,
+      "app_id": "34966855",
+      "name": "解压超解压",
+      "category": "休闲",
+      "publisher": "海南麦豆信息科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/30a587b2ed1923eaefbaaff274156dcf"
+    },
+    {
+      "rank": 18,
+      "app_id": "34963304",
+      "name": "无尽火线",
+      "category": "休闲",
+      "publisher": "奇迹互动（北京）科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d642b4d8900be87a47d25ecadc590d46"
+    },
+    {
+      "rank": 19,
+      "app_id": "34967144",
+      "name": "巨兽破城进化",
+      "category": "休闲",
+      "publisher": "",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/31217b0165076ac3e11f1c63213d03c0"
+    },
+    {
+      "rank": 20,
+      "app_id": "34592338",
+      "name": "贪吃蛇大作战",
+      "category": "休闲",
+      "publisher": "武汉微派网络科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/4a56206194cf97be05b32771b213b3e2"
+    }
+  ]
+}

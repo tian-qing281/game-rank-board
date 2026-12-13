@@ -1,0 +1,171 @@
+{
+  "board_id": "dy_popularity",
+  "platform": "dy_minigame",
+  "rank_type": "popularity",
+  "date": "2026-12-13",
+  "fetched_at": "2026-12-13T15:55:12+08:00",
+  "source_url": "https://rank.gravity-engine.com/rank-data/douyin/day/",
+  "total_count": 20,
+  "items": [
+    {
+      "rank": 1,
+      "app_id": "34812511",
+      "name": "羊了个羊：星球",
+      "category": "消除",
+      "publisher": "北京简游科技有限公司天津分公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/336c5f7548b7a16829a9ea4e7ec3cf6e"
+    },
+    {
+      "rank": 2,
+      "app_id": "34812404",
+      "name": "抓大鹅",
+      "category": "消除",
+      "publisher": "青岛蓝飞互娱科技股份有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/3ae89e1398b59bb9c3f73261d30f76fe"
+    },
+    {
+      "rank": 3,
+      "app_id": "34963537",
+      "name": "思路很不寻常",
+      "category": "1",
+      "publisher": "广州冰尔信息科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/3aabd189b3df7e6badaa6df9731a547a"
+    },
+    {
+      "rank": 4,
+      "app_id": "34822487",
+      "name": "疯狂水世界",
+      "category": "模拟经营",
+      "publisher": "益世界网络科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/77de0b06cb4ad4e1b6d84607733ad6bb"
+    },
+    {
+      "rank": 5,
+      "app_id": "34952814",
+      "name": "指尖大挪移",
+      "category": "1",
+      "publisher": "重庆虚屿科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/54af05d8a24b2576e1d32c7a1455e454"
+    },
+    {
+      "rank": 6,
+      "app_id": "34964676",
+      "name": "智商狂飙",
+      "category": "1",
+      "publisher": "重庆宸启互娱科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/5dabc706e1f0609bfe15925295318911"
+    },
+    {
+      "rank": 7,
+      "app_id": "34952894",
+      "name": "赵云与阿斗",
+      "category": "塔防",
+      "publisher": "北京蜜獾兄弟科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/5cf0d2fdf0cd4ad78030759d28428a28"
+    },
+    {
+      "rank": 8,
+      "app_id": "34812506",
+      "name": "浪漫餐厅",
+      "category": "合成",
+      "publisher": "北京柠檬曲奇科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/899151519a546b9ecce38cc5119e174a"
+    },
+    {
+      "rank": 9,
+      "app_id": "34965898",
+      "name": "十万八千里",
+      "category": "1",
+      "publisher": "上海阳笙信息技术服务有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/143c7d3a08647703da905df86153a26d"
+    },
+    {
+      "rank": 10,
+      "app_id": "34812517",
+      "name": "躺平发育",
+      "category": "塔防",
+      "publisher": "北京蜜獾工坊科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/a35b748eb30c73b439ca51c9146dccbb"
+    },
+    {
+      "rank": 11,
+      "app_id": "34822805",
+      "name": "多乐升级",
+      "category": "扑克牌",
+      "publisher": "北京蓝色创想网络科技有限责任公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/8a652b5801031dd1a143e8bdaa05763e"
+    },
+    {
+      "rank": 12,
+      "app_id": "34965588",
+      "name": "甄嬛传：归来",
+      "category": "合成",
+      "publisher": "深圳市拾光筑梦文化传媒有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/44a396fee2fd008eb17b384284ebfdb3"
+    },
+    {
+      "rank": 13,
+      "app_id": "34817758",
+      "name": "梦幻消除战",
+      "category": "合成",
+      "publisher": "广州喜势网络科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/c844ef64176aa531145c45bba5ea0235"
+    },
+    {
+      "rank": 14,
+      "app_id": "34922325",
+      "name": "肥鹅美食街",
+      "category": "超休闲",
+      "publisher": "北京豪腾创想科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/156e30bfc9c73035e67be87b0406b53f"
+    },
+    {
+      "rank": 15,
+      "app_id": "34815530",
+      "name": "这关难不难",
+      "category": "1",
+      "publisher": "海南麦豆信息科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/bc774288c91e9eb24cf4a9f6c29abc3f"
+    },
+    {
+      "rank": 16,
+      "app_id": "34970236",
+      "name": "解忧游戏铺",
+      "category": "1",
+      "publisher": "重庆宸启互娱科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f1b39f8412ad80b9d52b29daa7924217"
+    },
+    {
+      "rank": 17,
+      "app_id": "34966433",
+      "name": "脑洞蹦跳闯迷关",
+      "category": "1",
+      "publisher": "广州冰尔信息科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/ca714063d0df8001f04a2a0ba17af0ce"
+    },
+    {
+      "rank": 18,
+      "app_id": "34812516",
+      "name": "贪吃蛇大作战",
+      "category": "即时战斗",
+      "publisher": "武汉微派网络科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/b762f6ee25402d42f17fe708297a455e"
+    },
+    {
+      "rank": 19,
+      "app_id": "34967187",
+      "name": "不要点错",
+      "category": "超休闲",
+      "publisher": "北京游戏王国科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/9451d25dc10c24dc1b61351014290bb1"
+    },
+    {
+      "rank": 20,
+      "app_id": "34812812",
+      "name": "极速赛车向前冲",
+      "category": "竞速",
+      "publisher": "深圳市引力乐园科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/989d45e081d53257d580149efa50a52a"
+    }
+  ]
+}

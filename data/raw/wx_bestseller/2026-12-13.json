@@ -1,0 +1,171 @@
+{
+  "board_id": "wx_bestseller",
+  "platform": "wx_minigame",
+  "rank_type": "bestseller",
+  "date": "2026-12-13",
+  "fetched_at": "2026-12-13T15:53:38+08:00",
+  "source_url": "https://rank.gravity-engine.com/rank-data/wechat/day/",
+  "total_count": 20,
+  "items": [
+    {
+      "rank": 1,
+      "app_id": "34592330",
+      "name": "向僵尸开炮",
+      "category": "休闲",
+      "publisher": "海南盛昌网络科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/2ff6b3e53aa84522c310ef0ab9765ae4"
+    },
+    {
+      "rank": 2,
+      "app_id": "34813882",
+      "name": "道友来挖宝",
+      "category": "角色",
+      "publisher": "深圳雷霆信息技术有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/8689db46b643ad0e944e08788c075e07"
+    },
+    {
+      "rank": 3,
+      "app_id": "34692328",
+      "name": "三国：冰河时代",
+      "category": "其他",
+      "publisher": "欢游互动（北京）科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/8266f46649fb00772ba1363069d1ab3e"
+    },
+    {
+      "rank": 4,
+      "app_id": "34963367",
+      "name": "向末日开炮",
+      "category": "休闲",
+      "publisher": "海南易多量科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/07f3346ce3cd03764e6cbbbf1a9d7b52"
+    },
+    {
+      "rank": 5,
+      "app_id": "34592334",
+      "name": "咸鱼之王",
+      "category": "角色",
+      "publisher": "北京豪腾嘉科科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/ee31049e4aa04072e54369d85eab6ce3"
+    },
+    {
+      "rank": 6,
+      "app_id": "34967296",
+      "name": "我要去修行",
+      "category": "角色",
+      "publisher": "",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/d86954ecedb7a3d1d7ea4b26e71d947e"
+    },
+    {
+      "rank": 7,
+      "app_id": "34592381",
+      "name": "跃动小子",
+      "category": "休闲",
+      "publisher": "波克科技集团有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/9b55ac030b0c695137f8079c6524cae2"
+    },
+    {
+      "rank": 8,
+      "app_id": "34632349",
+      "name": "无尽冬日",
+      "category": "竞技",
+      "publisher": "点点互动（北京）科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/23581fa35013fd5ff1c3319332df3482"
+    },
+    {
+      "rank": 9,
+      "app_id": "34816565",
+      "name": "永远的蔚蓝星球",
+      "category": "休闲",
+      "publisher": "广州颂悦信息技术有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/09ac23a2094642b7a2520b5850d89dca"
+    },
+    {
+      "rank": 10,
+      "app_id": "34592329",
+      "name": "浪漫餐厅",
+      "category": "休闲",
+      "publisher": "北京柠檬微趣科技股份有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/4e6117ad571bb3900200f3927f1b5592"
+    },
+    {
+      "rank": 11,
+      "app_id": "34819273",
+      "name": "我的花园世界",
+      "category": "休闲",
+      "publisher": "厦门麟贝互娱科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/56bdf38b0e0dc79934938bd4f73b9850"
+    },
+    {
+      "rank": 12,
+      "app_id": "34632429",
+      "name": "三国杀",
+      "category": "休闲",
+      "publisher": "杭州游卡网络技术有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/e5fa1b4b20335fcd592697ee604531f1"
+    },
+    {
+      "rank": 13,
+      "app_id": "34820282",
+      "name": "向往的生活",
+      "category": "休闲",
+      "publisher": "深圳市必凡娱乐科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f394e815d74509c5ff6c735855926437"
+    },
+    {
+      "rank": 14,
+      "app_id": "34817273",
+      "name": "梦幻消除战",
+      "category": "休闲",
+      "publisher": "广州喜势网络科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/48789b6413ca1767ec9b527a5210e21f"
+    },
+    {
+      "rank": 15,
+      "app_id": "34802431",
+      "name": "造化仙府",
+      "category": "休闲",
+      "publisher": "上海沛炫网络科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/0107234bc21f91b8d57cfb07f6489014"
+    },
+    {
+      "rank": 16,
+      "app_id": "34965446",
+      "name": "甄嬛传：归来",
+      "category": "休闲",
+      "publisher": "深圳市拾光筑梦文化传媒有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f46ec606ee313d68c0c7d1b3a1b95697"
+    },
+    {
+      "rank": 17,
+      "app_id": "34842350",
+      "name": "疯狂水世界",
+      "category": "休闲",
+      "publisher": "益世界网络科技有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/f96d902ca11e623ed393c5dc6f92c410"
+    },
+    {
+      "rank": 18,
+      "app_id": "34818118",
+      "name": "奔奔王国",
+      "category": "竞技",
+      "publisher": "福州点点松云网络有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/4fd1672124806da7d544d6190b07faa6"
+    },
+    {
+      "rank": 19,
+      "app_id": "34592326",
+      "name": "腾讯欢乐斗地主",
+      "category": "棋牌",
+      "publisher": "深圳市腾讯计算机系统有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/3346274bed9aabffae3b4fb958caa380"
+    },
+    {
+      "rank": 20,
+      "app_id": "34963907",
+      "name": "工匠小能手",
+      "category": "休闲",
+      "publisher": "深圳市飞鸟与鱼科技开发有限公司",
+      "icon": "https://gravity-client-resource.oss-cn-hangzhou.aliyuncs.com/1/icon/fc59c61916efd8fd9e3a58612bcd7a0f"
+    }
+  ]
+}
