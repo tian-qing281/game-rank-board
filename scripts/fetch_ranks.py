@@ -59,8 +59,38 @@ def parse_html(html_text):
             items.append(x)
     return items
 
+def fetch_gravity_fallback(session, board, date_str):
+    """主源被云端 IP 限流(429)时的当日公开 JSON 兜底（严格校验日期一致）。"""
+    plat_map = {"wx_minigame": "wechat", "dy_minigame": "douyin"}
+    url = f"https://rank.gravity-engine.com/rank-data/{plat_map[board['platform']]}/day/"
+    resp = session.get(url, timeout=20)
+    resp.raise_for_status()
+    for rk in resp.json().get("ranks", []):
+        if rk.get("type") != board["rank_type"]:
+            continue
+        lst = rk.get("data", {}).get("list", [])
+        if not lst or lst[0].get("stat_datetime") != date_str:
+            raise ValueError(f"引力引擎日期不匹配: 期望 {date_str}，实际 {lst[0].get('stat_datetime') if lst else 'empty'}")
+        items = []
+        for x in lst:
+            info = x.get("app_info") or {}
+            name = _clean(info.get("app_name"))
+            if not name or not x.get("ranking"):
+                continue
+            items.append({
+                "rank": int(x["ranking"]),
+                "app_id": str(x.get("app_id") or "").strip(),
+                "name": name,
+                "category": _clean(info.get("game_type_main_name")),
+                "publisher": _clean(info.get("publisher_name")),
+                "icon": _clean(info.get("icon_url")),
+            })
+        items.sort(key=lambda r: r["rank"])
+        return items, url
+    raise ValueError(f"引力引擎未找到榜单: {board['id']}")
+
 def fetch_day(session, board, date_str, force=False):
-    """抓取单榜单日全量数据；本地已有非空缓存时默认跳过请求。"""
+    """抓取单榜单日全量数据；本地已有非空缓存时默认跳过请求，主源失败时降级引力引擎。"""
     cache_path = DATA_DIR / "raw" / board["id"] / f"{date_str}.json"
     if cache_path.exists() and not force:
         cached = json.loads(cache_path.read_text(encoding="utf-8")).get("items", [])
@@ -68,25 +98,34 @@ def fetch_day(session, board, date_str, force=False):
             return cached, True
     params = {"platform": board["platform"], "rank_type": board["rank_type"], "period": "day", "date": date_str}
     full_url, last_err = f"{BASE_URL}?{urlencode(params)}", None
+    items, used_url = None, full_url
     for attempt in range(1, 4):
         time.sleep(1.5)  # 仅真实请求前限流，防 429
         try:
             resp = session.get(BASE_URL, params=params, timeout=20)
             if resp.status_code == 429:
+                last_err = "HTTP 429"
                 time.sleep(4 * attempt)
                 continue
             resp.raise_for_status()
-            items = parse_html(resp.text)
-            if not items:
+            parsed = parse_html(resp.text)
+            if not parsed:
                 raise ValueError(f"未解析到榜单条目: {full_url}")
-            cache_path.parent.mkdir(parents=True, exist_ok=True)
-            payload = {"board_id": board["id"], "platform": board["platform"], "rank_type": board["rank_type"], "date": date_str, "fetched_at": datetime.now(TZ_CN).replace(microsecond=0).isoformat(), "source_url": full_url, "total_count": len(items), "items": items}
-            cache_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-            return items, False
+            items = parsed
+            break
         except Exception as exc:
             last_err = exc
             time.sleep(2 * attempt)
-    raise RuntimeError(f"抓取失败（重试3次）: {board['id']} {date_str} -> {last_err}")
+    if not items:
+        try:
+            items, used_url = fetch_gravity_fallback(session, board, date_str)
+            print(f"[降级引力] {board['id']:14s} {date_str} (主源失败: {last_err})")
+        except Exception as fb_exc:
+            raise RuntimeError(f"主源与兜底源均抓取失败: {board['id']} {date_str} -> 主源={last_err} | 兜底={fb_exc}")
+    cache_path.parent.mkdir(parents=True, exist_ok=True)
+    payload = {"board_id": board["id"], "platform": board["platform"], "rank_type": board["rank_type"], "date": date_str, "fetched_at": datetime.now(TZ_CN).replace(microsecond=0).isoformat(), "source_url": used_url, "total_count": len(items), "items": items}
+    cache_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    return items, False
 
 def calc_changes(curr_items, prev_items):
     """用前一日全量原始榜（Top 100+）比对当日榜单，计算精确名次变化。"""
